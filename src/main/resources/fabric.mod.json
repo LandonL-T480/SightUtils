@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "glacitehelper",
+  "version": "${version}",
+  "name": "Glacite Helper",
+  "description": "Glacite Tunnels and mining quality-of-life for Hypixel SkyBlock.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.glacite.GlaciteHelper"] },
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

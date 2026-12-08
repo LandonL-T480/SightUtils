@@ -1,0 +1,365 @@
+[
+ {
+  "id": "mining_speed",
+  "name": "Mining Speed",
+  "max": 50,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 3.0,
+  "gain": 20,
+  "stat": "Mining Speed"
+ },
+ {
+  "id": "mining_speed_boost",
+  "name": "Mining Speed Boost",
+  "max": 1
+ },
+ {
+  "id": "precision_mining",
+  "name": "Precision Mining",
+  "max": 1
+ },
+ {
+  "id": "mining_fortune",
+  "name": "Mining Fortune",
+  "max": 50,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 3.05,
+  "gain": 2,
+  "stat": "Mining Fortune"
+ },
+ {
+  "id": "titanium_insanium",
+  "name": "Titanium Insanium",
+  "max": 50,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 3.1
+ },
+ {
+  "id": "pickobulus",
+  "name": "Pickobulus",
+  "max": 1
+ },
+ {
+  "id": "luck_of_the_cave",
+  "name": "Luck of the Cave",
+  "max": 45,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 3.07
+ },
+ {
+  "id": "efficient_miner",
+  "name": "Efficient Miner",
+  "max": 100,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 2.6
+ },
+ {
+  "id": "quick_forge",
+  "name": "Quick Forge",
+  "max": 20,
+  "powder": "MITHRIL",
+  "offset": 2,
+  "exp": 4.0
+ },
+ {
+  "id": "sky_mall",
+  "name": "Sky Mall",
+  "max": 1
+ },
+ {
+  "id": "old_school",
+  "name": "Old-School",
+  "max": 20,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 4.0,
+  "gain": 5,
+  "stat": "Ore Fortune"
+ },
+ {
+  "id": "professional",
+  "name": "Professional",
+  "max": 140,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 2.3,
+  "gain": 5,
+  "stat": "Gemstone Speed"
+ },
+ {
+  "id": "mole",
+  "name": "Mole",
+  "max": 200,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 2.2
+ },
+ {
+  "id": "gem_lover",
+  "name": "Gem Lover",
+  "max": 20,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 4.0,
+  "gain": 4,
+  "stat": "Gemstone Fortune"
+ },
+ {
+  "id": "seasoned_mineman",
+  "name": "Seasoned Mineman",
+  "max": 100,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 2.3
+ },
+ {
+  "id": "front_loaded",
+  "name": "Front Loaded",
+  "max": 1
+ },
+ {
+  "id": "daily_grind",
+  "name": "Daily Grind",
+  "max": 1
+ },
+ {
+  "id": "core_of_the_mountain",
+  "name": "Core of the Mountain",
+  "max": 10,
+  "table": [
+   0,
+   50000,
+   100000,
+   200000,
+   300000,
+   400000,
+   600000,
+   750000,
+   1000000,
+   1250000,
+   0
+  ]
+ },
+ {
+  "id": "daily_powder",
+  "name": "Daily Powder",
+  "max": 1
+ },
+ {
+  "id": "anomalous_desire",
+  "name": "Tunnel Vision",
+  "max": 1
+ },
+ {
+  "id": "blockhead",
+  "name": "Blockhead",
+  "max": 20,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 4.0,
+  "gain": 5,
+  "stat": "Block Fortune"
+ },
+ {
+  "id": "subterranean_fisher",
+  "name": "Subterranean Fisher",
+  "max": 40,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.7
+ },
+ {
+  "id": "keep_it_cool",
+  "name": "Keep It Cool",
+  "max": 50,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.07
+ },
+ {
+  "id": "lonesome_miner",
+  "name": "Lonesome Miner",
+  "max": 45,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.07
+ },
+ {
+  "id": "great_explorer",
+  "name": "Great Explorer",
+  "max": 20,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 4.0
+ },
+ {
+  "id": "maniac_miner",
+  "name": "Maniac Miner",
+  "max": 1
+ },
+ {
+  "id": "powder_buff",
+  "name": "Powder Buff",
+  "max": 50,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.2
+ },
+ {
+  "id": "speedy_mineman",
+  "name": "Speedy Mineman",
+  "max": 50,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.2,
+  "gain": 40,
+  "stat": "Mining Speed"
+ },
+ {
+  "id": "fortunate_mineman",
+  "name": "Fortunate Mineman",
+  "max": 50,
+  "powder": "GEMSTONE",
+  "offset": 2,
+  "exp": 3.2,
+  "gain": 3,
+  "stat": "Mining Fortune"
+ },
+ {
+  "id": "warm_heart",
+  "name": "Warm Heart",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.1
+ },
+ {
+  "id": "miners_blessing",
+  "name": "Miner's Blessing",
+  "max": 1
+ },
+ {
+  "id": "no_stone_unturned",
+  "name": "No Stone Unturned",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.05
+ },
+ {
+  "id": "strong_arm",
+  "name": "Strong Arm",
+  "max": 100,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 2.3,
+  "gain": 5,
+  "stat": "Dwarven Metal Speed"
+ },
+ {
+  "id": "steady_hand",
+  "name": "Steady Hand",
+  "max": 100,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 2.6
+ },
+ {
+  "id": "mineshaft_mayhem",
+  "name": "Mineshaft Mayhem",
+  "max": 1
+ },
+ {
+  "id": "surveyor",
+  "name": "Surveyor",
+  "max": 20,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 4.0
+ },
+ {
+  "id": "metal_head",
+  "name": "Metal Head",
+  "max": 20,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 4.0,
+  "gain": 5,
+  "stat": "Dwarven Metal Fortune"
+ },
+ {
+  "id": "rags_to_riches",
+  "name": "Rags to Riches",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.05,
+  "gain": 4,
+  "stat": "Mineshaft Fortune"
+ },
+ {
+  "id": "eager_adventurer",
+  "name": "Eager Adventurer",
+  "max": 100,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 2.3,
+  "gain": 4,
+  "stat": "Mineshaft Speed"
+ },
+ {
+  "id": "gemstone_infusion",
+  "name": "Gemstone Infusion",
+  "max": 1
+ },
+ {
+  "id": "crystalline",
+  "name": "Crystalline",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.3
+ },
+ {
+  "id": "gifts_from_the_departed",
+  "name": "Gifts from the Departed",
+  "max": 100,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 2.45
+ },
+ {
+  "id": "mining_master",
+  "name": "Mining Master",
+  "max": 10,
+  "powder": "GLACITE",
+  "offset": 8,
+  "exp": 5.0
+ },
+ {
+  "id": "dead_mans_chest",
+  "name": "Dead Man's Chest",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.2
+ },
+ {
+  "id": "vanguard_seeker",
+  "name": "Vanguard Seeker",
+  "max": 50,
+  "powder": "GLACITE",
+  "offset": 2,
+  "exp": 3.1
+ },
+ {
+  "id": "sheer_force",
+  "name": "Sheer Force",
+  "max": 1
+ }
+]
